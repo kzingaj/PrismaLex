@@ -21,6 +21,8 @@ Source code closed; this repository holds the archived build log for PrismaLex 1
 
 - PrismaLex 1.0: Phase 1 of 4 
 
+Try the app: (coming soon!)
+
 ---
 
 Kzinga K. A. Jimenez · Founder & System Architect · 2026
