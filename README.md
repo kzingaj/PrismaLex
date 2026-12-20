@@ -3,8 +3,6 @@ PrismaLex is a local-first platform for writers, authors, conlangers, game devel
 
 *Note: PrismaLex first began as a prototype built with partial LLM ***coding assistance***. All ***design and creative decisions*** for PrismaLex remain that of the creator, not the machine. PrismaLex has no built-in AI features and sends your writing nowhere.*
 
-An MDV Lab project.
-
 ### Tools
 
 - IDEs: Visual Studio Code, Spck Editor 
@@ -24,5 +22,7 @@ Source code closed; this repository holds the link to the live site and the arch
 Try the app: (coming soon!)
 
 ---
+
+An MDV Lab project, under the Mariposa Digital Ventures Lab. 
 
 Kzinga K. A. Jimenez · Founder & System Architect · 2026
