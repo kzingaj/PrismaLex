@@ -5,7 +5,11 @@ An MDV Lab project.
 
 ### Status
 
-Source code is closed; this repository holds the build log. 
+Source code is closed; this repository holds the archived build log for PrismaLex 1.0 Beta. 
+
+PrismaLex 1.0 Beta: **Shipped/launched**
+
+PrismaLex 1.0: Phase 1 of 4 
 
 ---
 
