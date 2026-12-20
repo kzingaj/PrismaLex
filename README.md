@@ -3,13 +3,10 @@ PrismaLex is a local-first platform for writers, authors, conlangers, game devel
 
 An MDV Lab project.
 
----
-
 ### Status
 
 Source code is closed; this repository holds the build log. 
 
----
 ---
 
 Kzinga K. A. Jimenez · Founder & System Architect · 2026
