@@ -5,6 +5,12 @@ PrismaLex is a local-first platform for writers, authors, conlangers, game devel
 
 An MDV Lab project.
 
+### Tools
+
+- IDEs: VS Code, Spck Editor 
+- Version Control: GitHub 
+- Hosting: Cloudflare (beta version) 
+
 ### Status
 
 Source code closed; this repository holds the archived build log for PrismaLex 1.0 Beta. 
