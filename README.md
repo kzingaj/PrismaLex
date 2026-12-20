@@ -7,8 +7,9 @@ An MDV Lab project.
 
 ### Tools
 
-- IDEs: VS Code, Spck Editor 
-- LLMs: Aisha, Claude 
+- IDEs: Visual Studio Code, Spck Editor 
+- LLMs: Aisha, Claude
+- Iteration Notes: PrismaLex (app), PrismaLex build log(s)
 - Version Control: GitHub 
 - Hosting: Cloudflare (beta version) 
 
