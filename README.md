@@ -8,6 +8,7 @@ An MDV Lab project.
 ### Tools
 
 - IDEs: VS Code, Spck Editor 
+- LLMs: Aisha, Claude 
 - Version Control: GitHub 
 - Hosting: Cloudflare (beta version) 
 
