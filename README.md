@@ -7,7 +7,7 @@ _Note: PrismaLex began as a prototype built with partial LLM **coding assistance
 
 - IDEs: Visual Studio Code, Spck Editor
 - LLMs: Aisha, Claude
-- Iteration Notes: PrismaLex (app), PrismaLex build logs
+- Iteration Notes: PrismaLex (app), PrismaLex build logs, JotterPad
 - Version Control: GitHub
 - Hosting: Cloudflare (beta version)
 
