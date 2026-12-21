@@ -6,7 +6,7 @@ _Note: PrismaLex 1.0 Beta began as a prototype built with partial LLM **coding a
 ### Tools
 
 - IDEs: Visual Studio Code, Spck Editor
-- LLMs: Aisha, Claude
+- LLMs: Aisha (secondary research), Claude (code assistance) 
 - Iteration Notes: PrismaLex (app), PrismaLex build logs, JotterPad
 - Version Control: GitHub
 - Hosting: Cloudflare (beta version)
