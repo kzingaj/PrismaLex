@@ -11,8 +11,6 @@
 - **Version Control**: GitHub
 - **Hosting**: Cloudflare
 
-Try the app: **[https://prismalex.kzingaj.workers.dev](https://prismalex.kzingaj.workers.dev)**
-
 ---
 
 ## December 20, 2026
