@@ -1,5 +1,5 @@
 # PrismaLex
-PrismaLex is a local-first writing studio for writers, authors, conlangers, game developers, coders, educators and researchers. It works in your browser on desktop and mobile, and installs like an app.
+PrismaLex is a local-first writing studio for writers, conlangers, game developers, educators, and researchers. It works in your browser on desktop and mobile, and installs like an app.
 
 _Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM **coding assistance**. All **design and creative decisions** for PrismaLex remain the creator's, not the machine's. PrismaLex has no built-in AI features and never sends your writing anywhere._
 
