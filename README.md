@@ -1,7 +1,7 @@
 # PrismaLex
 PrismaLex is a local-first work desk for writers (especially those who write speculative fiction), conlangers, game developers, educators, students, and researchers. It works in your browser on desktop and mobile, and installs like an app. Functional offline. 
 
-_Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM **JavaScript coding assistance**. All **design and creative decisions** for PrismaLex remain the creator's, not the machine's. PrismaLex has no built-in AI features and user data stays on their working device. Private, confidential IP is never sent anywhere._
+_Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM **JavaScript coding assistance**. All **design and creative decisions** for PrismaLex remain the creator's, not the machine's. PrismaLex has no built-in AI features and user data stays on the user's working device. Private, confidential IP is never sent anywhere._
 
 ### Tools
 
