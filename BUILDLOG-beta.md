@@ -7,7 +7,7 @@
 
 - **Languages**: HTML5, CSS, JavaScript
 - **IDEs**: Spck Editor, VS Code
-- **LLMs**: Aisha, Claude
+- **LLMs**: Aisha (secondary research), Claude (coding assistance)
 - **Version Control**: GitHub
 - **Hosting**: Cloudflare
 
