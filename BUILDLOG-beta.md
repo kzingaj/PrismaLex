@@ -11,7 +11,14 @@
 - **Version Control**: GitHub
 - **Hosting**: Cloudflare
 
+Try the app: **[https://prismalex.kzingaj.workers.dev](https://prismalex.kzingaj.workers.dev)**
+
 ---
+
+## December 21, 2026 
+
+- Several edits to the 'about' page
+
 ## December 20, 2026
 
 **Back up a whole project in one click**
@@ -171,10 +178,10 @@
 ---
 ## Before 1.0
 
-- **December 2-9, 2026:** User research / digital ethnography through social channels (Substack, Reddit, WhatsApp) and in-person (college students, both 20, psychology and visual arts major, history teacher, 59, museum education consultant, 61)
+- **December 2-9, 2026:** User research / digital ethnography through social channels (Substack, WhatsApp) and in-person (college students, both 20, psychology and visual arts major, history teacher, 59, museum education consultant, 61)
 - **November 26, 2026:** Files and 'Download' added to prototype
 - **November 23, 2026:** Rough, functional web prototype and first spec created
 - **October 2024 - November 2026:**
+  - Bullet points for ideas around a writing tool that assists in teaching language/syntax. Adult ESL students were an influence in decision-making. Other influences: offline-friendly workflow tech for those with low bandwidth/connections, early 2000s children's digital products (example: VTech), DIY computing methods
   - Idea-sketching, mental visualization, rough hand sketching, all turning to digital static mockups and over three to four varying iterations
-  - Bullet points for ideas around a writing tool that assists in teaching language/syntax. Adult ESL students were an influence in decision-making. Other influences: offline-friendly workflow tech for those with low bandwidth/connections, early millenium children's digital products (example: VTech), DIY computing methods
   - Casual research across overlapping fields, including my own work teaching ESL at the time. Early feedback and opinions from writers, educators, students, case workers, and library specialists. Digital research covered various writing platforms.
