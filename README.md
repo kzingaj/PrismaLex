@@ -7,7 +7,7 @@ _Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM **JavaScript c
 
 - IDEs: Visual Studio Code, Spck Editor
 - Languages: HTML5, CSS, JavaScript
-- LLMs: Aisha (secondary research), Claude (code assistance) 
+- LLMs: Aisha (secondary research), Claude (JavaScript assistance) 
 - Iteration Notes: PrismaLex (app), PrismaLex build logs, JotterPad
 - Version Control: GitHub
 - Hosting: Cloudflare (beta version)
