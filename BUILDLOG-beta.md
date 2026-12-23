@@ -178,7 +178,7 @@ Try the app: **[https://prismalex.kzingaj.workers.dev](https://prismalex.kzingaj
 ---
 ## Before 1.0
 
-- **December 2-9, 2026:** User research / digital ethnography through social channels (Substack, WhatsApp) and in-person (college students, both 20, psychology and visual arts major, history teacher, 59, museum education consultant, 61)
+- **December 2-9, 2026:** User research / digital ethnography through social channels (Substack, Reddit, WhatsApp) and in-person (college students, both 20, psychology and visual arts major, history teacher, 59, museum education consultant, 61)
 - **November 26, 2026:** Files and 'Download' added to prototype
 - **November 23, 2026:** Rough, functional web prototype and first spec created
 - **October 2024 - November 2026:**
