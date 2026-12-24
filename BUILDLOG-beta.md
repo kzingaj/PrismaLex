@@ -183,5 +183,5 @@ Try the app: **[https://prismalex.kzingaj.workers.dev](https://prismalex.kzingaj
 - **November 23, 2026:** Rough, functional web prototype and first spec created
 - **October 2024 - November 2026:**
   - Idea-sketching, mental visualization, rough hand sketching, all turning to digital static mockups and over three to four varying iterations
-  - Bullet points for ideas around a writing tool that assists in teaching language/syntax. Adult ESL students were an influence in decision-making. Other influences: offline-friendly workflow tech for those with low bandwidth/connections, early 2000s children's digital products (example: VTech), DIY computing methods
+  - Bullet points for ideas around a writing tool that assists in teaching language/syntax. Adult ESL students were an influence in decision-making. Other influences: offline-friendly workflow tech for those with low bandwidth/connections, early millennium children's digital products (example: VTech), DIY computing methods
   - Informal research across overlapping fields, including my own work teaching ESL at the time. Early feedback and opinions from writers, educators, students, case workers, and library specialists. Digital research covered various writing platforms.
