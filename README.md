@@ -14,7 +14,7 @@ _Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM-assisted **Jav
 
 ### Status
 
-Source code closed. This repository holds the link to the live site and the build logs.
+Closed-source for now. This repository holds the link to the live site and the build logs.
 
 - PrismaLex 1.0 Beta: **Shipped**. Build log: [BUILDLOG-beta.md](BUILDLOG-beta.md)
 - PrismaLex 1.0: Phase 1 of 4
