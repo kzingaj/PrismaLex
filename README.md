@@ -25,4 +25,4 @@ Try the app: **[prismalex.kzingaj.workers.dev](https://prismalex.kzingaj.workers
 
 An MDV Lab project, under Mariposa Digital Ventures Lab.
 
-Kzinga K. A. Jimenez · Founder & System Architect · 2026
+Kzinga K. A. Jimenez · Founder & System Architect · 2027
