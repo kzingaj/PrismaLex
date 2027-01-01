@@ -5,7 +5,7 @@ _Note: PrismaLex 1.0 Beta began as a front-end prototype with LLM-assisted **Jav
 
 ### Tools
 
-- IDEs: Visual Studio Code, Spck Editor (mainly for Beta)
+- IDEs: Visual Studio Code, Spck Editor (mainly for pre-release Beta)
 - Languages: HTML5, CSS, JavaScript
 - LLMs: Aisha (secondary research), Claude (JavaScript assistance) 
 - Iteration Notes: PrismaLex (app), PrismaLex build logs, JotterPad
