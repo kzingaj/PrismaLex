@@ -15,6 +15,10 @@ Try the app: **[https://prismalex.kzingaj.workers.dev](https://prismalex.kzingaj
 
 ---
 
+## January 1, 2027
+
+-'Help' Page needed slight tweaking with 'Back To Writing' button 
+
 ## December 31, 2026 
 
 - Shift all noted copyright years to the accurate date (2027)
